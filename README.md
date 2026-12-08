@@ -26,7 +26,7 @@ Python 3.10 or newer.
 ## Install
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/polite-scraper.git
+git clone https://github.com/rivondave/polite-scraper.git
 cd polite-scraper
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\\Scripts\\activate
